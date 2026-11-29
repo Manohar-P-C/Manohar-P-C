@@ -1,26 +1,26 @@
 {
   "username": "Manohar-P-C",
-  "generated_at": "2026-11-28T15:40:11Z",
+  "generated_at": "2026-11-29T15:41:13Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 180,
-  "active_days": 58,
-  "avg_per_active_day": 3.1,
+  "total_contributions": 238,
+  "active_days": 60,
+  "avg_per_active_day": 4.0,
   "current_streak": {
-    "length": 38,
+    "length": 40,
     "start": "2026-10-21",
-    "end": "2026-11-27"
+    "end": "2026-11-29"
   },
   "longest_streak": {
-    "length": 38,
+    "length": 40,
     "start": "2026-10-21",
-    "end": "2026-11-27"
+    "end": "2026-11-29"
   },
   "best_day": {
-    "date": "2026-07-26",
-    "count": 11
+    "date": "2026-11-28",
+    "count": 43
   },
   "monthly": [
     {
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 62
+      "total": 120
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1760,7 +1725,7 @@
     {
       "date": "2026-10-25",
       "count": 8,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-10-26",
@@ -1880,7 +1845,7 @@
     {
       "date": "2026-11-18",
       "count": 8,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-11-19",
@@ -1929,8 +1894,13 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0,
-      "level": 0
+      "count": 43,
+      "level": 4
+    },
+    {
+      "date": "2026-11-29",
+      "count": 15,
+      "level": 4
     }
   ]
 }

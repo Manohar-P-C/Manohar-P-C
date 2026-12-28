@@ -1,22 +1,22 @@
 {
   "username": "Manohar-P-C",
-  "generated_at": "2026-12-27T13:35:49Z",
+  "generated_at": "2026-12-28T16:55:38Z",
   "range": {
     "start": "2025-12-28",
+    "end": "2026-12-28"
+  },
+  "total_contributions": 408,
+  "active_days": 88,
+  "avg_per_active_day": 4.6,
+  "current_streak": {
+    "length": 68,
+    "start": "2026-10-21",
     "end": "2026-12-27"
   },
-  "total_contributions": 407,
-  "active_days": 87,
-  "avg_per_active_day": 4.7,
-  "current_streak": {
-    "length": 67,
-    "start": "2026-10-21",
-    "end": "2026-12-26"
-  },
   "longest_streak": {
-    "length": 67,
+    "length": 68,
     "start": "2026-10-21",
-    "end": "2026-12-26"
+    "end": "2026-12-27"
   },
   "best_day": {
     "date": "2026-11-28",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 167
+      "total": 168
     }
   ],
   "days": [
@@ -1899,6 +1899,11 @@
     },
     {
       "date": "2026-12-27",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-28",
       "count": 0,
       "level": 0
     }
